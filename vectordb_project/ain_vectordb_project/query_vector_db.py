@@ -23,10 +23,13 @@ This script has two modes:
 
 import json
 import chromadb
+from pathlib import Path
 
-DB_PATH = "./chroma_db"
+BASE_DIR = Path(__file__).resolve().parent
+
+DB_PATH = str(BASE_DIR / "chroma_db")
 COLLECTION_NAME = "ain_chunks"
-question = " "
+question = " how to apply for a new license for a new business in nepal"
 
 
 def get_collection():
