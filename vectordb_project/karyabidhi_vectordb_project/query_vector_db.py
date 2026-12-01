@@ -26,6 +26,7 @@ import chromadb
 
 DB_PATH = "./chroma_db"
 COLLECTION_NAME = "nirdeshika_chunks"
+question = ""
 
 
 def get_collection():

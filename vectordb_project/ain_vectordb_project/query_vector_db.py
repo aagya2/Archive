@@ -23,10 +23,10 @@ This script has two modes:
 
 import json
 import chromadb
-from tempCodeRunnerFile import question
 
 DB_PATH = "./chroma_db"
 COLLECTION_NAME = "ain_chunks"
+question = " "
 
 
 def get_collection():
